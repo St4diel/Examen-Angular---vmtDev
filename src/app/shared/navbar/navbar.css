@@ -1,0 +1,4 @@
+.store-navbar nav button.active {
+  background: #fff;
+  color: var(--vmt-navy);
+}
