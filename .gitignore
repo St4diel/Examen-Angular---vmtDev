@@ -42,3 +42,20 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Variables de entorno locales y credenciales
+.env
+.env.*
+!.env.example
+
+# Exportaciones de Postman (pueden incluir email, contraseña o access_token)
+*.postman_collection.json
+*.postman_environment.json
+postman/
+
+# Claude Code: configuración y notas locales
+.claude/settings.local.json
+CLAUDE.local.md
